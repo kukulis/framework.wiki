@@ -36,13 +36,36 @@ Lets analyze these rules first:
 
 The code must be explicit about what it is doing. Of course framework doesn't force a bad programmer to make a good code but still, if it is easy to navigate code and easy understand what it is doing even if we do not know full ideas of the framework, then the framework is good.
 
-So with these statements above we do not propose exact principles how the framework should be built, but we may identify if the framework is good or not.
+So with these statements we may evaluate the framework if it is good or not in **euristic way** or in **practice**, but on theoretical basis we propose **functional programming** principle.
+There are special languages which work on **funcional programming** principles, which are not very popular, but here we will try to adopt the best what **functional programming** proposes. For example **java** programming language proposes **lambda expressions**, **php** proposes array_map, array_filter functions, which work in **lambda expression** principle.
+
+The features giving most benefit to functional programming are those:
+
+* immutable argument data;
+* data processing encapsulation;
+* data processing determinism;
+
+** Immutable argument data ** means, that when you pass arguments to a function, they should not be changed after function ends its work. 
+For example when you want to modify an array/object in a function, you must create a new array/object and copy each element from the source array and fill modified data.
+This **increases readability** greatly, because you must not search in the code where your data is changed, as data you need appears once in your code. This feature increases ability to use simultaneous processing too, as the main problem for simultaneous processing is when two different threads are trying to modify the same data. ** immutable arguments ** principle completely solves this problem.
+
+** data processing encapsulation ** means that all calculation you need, you must pass through function arguments. No global variables, no class parameters, no outside data should be received or modified during function execution.
+This also greatly increases readability as you feel safe when you call a function, because you know that it will not make any unexpected actions. When you really need to get data from outside (webservice or database) or write to outside (webservice or database), then you should write a separate function **specialized** for that task. And a business logic should be separated to different function which fully contracts ** data processing encapsulation ** principle.
+
+** data processing determinism ** means, that when you put same arguments to the function twice (or as many times you want), you should **always** receive the same result. 
+Actually this principle evolves from the ** data processing encapsulation ** or as we may say both of them comes in one couple.
+The main advantage of this principle is that you may now cover your code with ** tests **, because when result is determined, your test result directly depends only on if the ** tested ** function is modified or not, but will not depend if "something" is changed in your program/system.
 
 Lets take next group of traits.
 
 * Easy to modify code; 
 * Easy to scale;
 * Easy to reuse code;
+
+For these requirements we propose two objective programming principles:
+
+* high cohesion;
+* low coupling.
 
 
 
