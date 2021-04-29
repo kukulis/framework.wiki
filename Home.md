@@ -8,7 +8,7 @@ In general, framework is a set of rules which should be kept in the application 
 
 What is a rule in general? This is nothing else but limitations to be kept during developing process.
 
-There is proverb saying that: **perfect is an enemy of good** . What does it mean? This means that we should not expect to create such a framework, which solves all our future problems. So the following idea unfolds: If we can't make a perfect framework, then we should make just good enough framework. Also every framework will have its **shortcommings**. The question is, if these **shortcommings** will block the developing process or not. So if a framework if doesn't help then at least it should not obstruct a programmers work.
+There is proverb saying that: **perfect is an enemy of good** . What does it mean? This means that we should not expect to create such a framework, which solves all our future problems. So the following idea unfolds: If we can't make a perfect framework, then we should make just good enough framework. Also every framework will have its **shortcommings**. The question is, if these **shortcommings** will block the developing process or not. So if a framework if doesn't help then at least it should not obstruct a programmers work. So the ** flexible ** term evolves, which means that you should be able to do the same in several ways, because when one way is blocked, you go another :).
 
 Lets describe "good" framework traits/statements.
 
