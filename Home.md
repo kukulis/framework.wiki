@@ -67,6 +67,18 @@ For these requirements we propose two objective programming principles:
 * high cohesion;
 * low coupling.
 
+Cohesion is a class/function specialization. **High cohesion** means, that classes functions must be as much specialized as possible. This lets them to reuse elsewhere. Because if elsewhere you need to do one thing, and the class/function is doing two things, where second thing is not what you want, then you will not be able to reuse it. This correlates well with "functional programming" principle where you separate calculation code and a data read/write to outside resources code, to a separate functions or classes, to meet **data processing determinism** requirement, but in the same way you increase specialization/cohesion of your function/class.
+When you have a high cohesion functions, you also modify your code easier because when you want to modify one thing, you rewrite one function/class, but if the function/class does two things, then after rewriting the code which does first thing you must also copy code which makes this second thing; and this is usually bad sign.
+
+Coupling is a term which describes how strong classes/function (more classes in this case) are related to each other. **Low coupling** means that classes have weak relation or none at all. This helps you to modify a code without being afraid that it will affect system functionality where you were not planned to modify.
+This is a usual problem of all big systems, because when systems grow larger, it comes harder and harder to make small changes, because each changes affects the whole system's work. This is an example of **high coupling** (BAD), instead of **low coupling** (GOOD) in your system.
+
+Lets take the next group of "good traits":
+
+* Final application easy to maintain;
+* Final application is stable reliable;
+* Final application is efficient in speed, memory consumption, disk consumption;
+* Final application satisfies client needs.
 
 
 
