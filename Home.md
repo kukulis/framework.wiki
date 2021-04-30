@@ -73,6 +73,8 @@ When you have a high cohesion functions, you also modify your code easier becaus
 Coupling is a term which describes how strong classes/function (more classes in this case) are related to each other. **Low coupling** means that classes have weak relation or none at all. This helps you to modify a code without being afraid that it will affect system functionality where you were not planned to modify.
 This is a usual problem of all big systems, because when systems grow larger, it comes harder and harder to make small changes, because each changes affects the whole system's work. This is an example of **high coupling** (BAD), instead of **low coupling** (GOOD) in your system.
 
+Later we will give examples where the **low coupling** and **high cohesion** are used in good and in a bad manner, and we will propose how to solve them.
+
 Lets take the next group of "good traits":
 
 * Final application easy to maintain;
