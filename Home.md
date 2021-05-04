@@ -77,11 +77,41 @@ Later we will give examples where the **low coupling** and **high cohesion** are
 
 Lets take the next group of "good traits":
 
-* Final application easy to maintain;
-* Final application is stable reliable;
+* Final application is easy to maintain;
+* Final application is stable and reliable;
 * Final application is efficient in speed, memory consumption, disk consumption;
 * Final application satisfies client needs.
 
+We will analyze these traits by a list of advice (some of them) from https://12factor.net. Also will include other sources to relate on.
+Actually this part is too wide to cover everything in a small amount of text; we will try to mention most important things.
+
+**Final application is easy to maintain**
+This may be decomposed to following parts:
+
+* Comfortable way to deploy;
+* Comfortable way cope incidents;
+* Comfortable way to make small changes of functionality.
+
+To be able to deploy application with a comfort, there must be simple script to do that including **code changes**, **data migrations** and **configuration** changes. This all comes from instrumental part of the framework, which we will no go deep. Just when we rate a particular framework, we will have in mind if it has all these tools.
+From the 12factor.net we may mark out two important topics which helps a lot in this step: well structured **Codebase** and **dependencies**, separated **configurations**.
+
+**Comfortable way to cope incidents.** 
+On this topic we must have a way to track out what happened. The most popular way to do this is using some **logging** system. Also to cope these incidents we must have a functionality to modify data on a live server, assign user rights and so on. Also backuping services should be used on a really big incidents, but it is out of the framework care. What is in the framework care, is how the **logging** and **rights** assigning features are implemented in the application.
+
+**Comfortable way to make small changes of functionality** 
+If the code is structured well enough to meet the previously mentioned "traits", the changes will be easy to make even in the live environment.
 
 
+**Final application is stable and reliable**
+**Tests.**
+And tests depends on **low coupling** and **high cohesion** and **functional programming principles** from the previously mentioned "traits".
+Also if you reuse your classes/functions a lot, you will be able to write a more reliable application, because when you use a function/class which you know works correctly, you will be saved from writing a new class/function and make error there :)
+
+
+**Final application is efficient in speed, memory consumption, disk consumption** 
+This is a complex topic. No framework will secure you from making an inefficient application. But if you take care of **low coupling** and **high cohesion** principles, you may be will load only the data which is needed for a **particular task**. So the memory and processor power will be saved :).
+
+**Final application satisfies client needs.**
+First of all question arises: How many code lines, classes and function you need to write to implement a particular feature. In this we may compare different frameworks.
+Also a framework flexibility comes back to mind: if the framework rules doesn't obstruct you to make a functionality which fall in to framework rules set or not.
 
