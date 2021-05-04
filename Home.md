@@ -115,3 +115,11 @@ This is a complex topic. No framework will secure you from making an inefficient
 First of all question arises: How many code lines, classes and function you need to write to implement a particular feature. In this we may compare different frameworks.
 Also a framework flexibility comes back to mind: if the framework rules doesn't obstruct you to make a functionality which fall in to framework rules set or not.
 
+## Conclusions
+We described some hints how to evaluate a particular framework is it "good" or not so good :).
+
+## Following reading
+Next we will propose a layered architecture for building a particular framework.
+
+
+
