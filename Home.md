@@ -103,7 +103,7 @@ If the code is structured well enough to meet the previously mentioned "traits",
 
 
 **Final application is stable and reliable**
-**Tests.**
+Answer is: **Tests.**
 And tests depends on **low coupling** and **high cohesion** and **functional programming principles** from the previously mentioned "traits".
 Also if you reuse your classes/functions a lot, you will be able to write a more reliable application, because when you use a function/class which you know works correctly, you will be saved from writing a new class/function and make error there :)
 
