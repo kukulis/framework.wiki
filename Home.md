@@ -121,5 +121,5 @@ We described some hints how to evaluate a particular framework is it "good" or n
 ## Following reading
 Next we will propose a layered architecture for building a particular framework.
 
-
+[Layered architecture framework](https://github.com/kukulis/framework/wiki/Layered-architecture-framework)
 
