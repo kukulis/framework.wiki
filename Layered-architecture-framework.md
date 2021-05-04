@@ -31,7 +31,7 @@ Services - the classes/functions - called from a higher layers functions/classes
 Programmer should always try to keep these classes function as small and as brief as possible.
 
 
-## gains from layered architecture.
+## gains from a layered architecture.
 
 The layering principle helps to keep a high cohesion and a low coupling principles in a very good manner. 
 Also this architecture lets to run a "test covered" project.
