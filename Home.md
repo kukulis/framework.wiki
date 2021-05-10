@@ -40,7 +40,7 @@ So with these statements we may evaluate the framework if it is good or not in *
 
 There are special languages which work strictly on **funcional programming** principles, which are not very popular, but here we will try to adopt the best what **functional programming** proposes and which could fit to any programming language.
 
-Functional programming introduces such principles which may be used in any programming language and helps to enhance your code a lot:
+Functional programming introduces [pure function](https://en.wikipedia.org/wiki/Pure_function) term which has such features:
 
 * immutable argument data;
 * data processing encapsulation;
@@ -56,6 +56,8 @@ This also greatly increases readability as you feel safe when you call a functio
 **data processing determinism** means, that when you put same arguments to the function twice (or as many times you want), you should **always** receive the same result. 
 Actually this principle evolves from the **data processing encapsulation** or as we may say both of them comes in one couple.
 The main advantage of this principle is that you may now cover your code with **tests**, because when result is determined, your test result directly depends only on if the **tested function** is modified or not, but will not depend if "something" is changed in your program/system.
+
+
 
 Lets take next group of traits.
 
