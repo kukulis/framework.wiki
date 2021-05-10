@@ -4,7 +4,7 @@
 
 What is a framework after all? 
 
-In general, framework is a set of rules which should be kept in the application developing process plus base code libraries and coding instrumental scripts.
+In general, a framework is a set of rules which should be kept in the application developing process plus base code libraries and coding instrumental scripts.
 
 What is a rule in general? This is nothing else but limitations to be kept during developing process.
 
