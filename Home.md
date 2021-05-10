@@ -6,9 +6,14 @@ What is a framework after all?
 
 In general, a framework is a set of rules which should be kept in the application developing process plus base code libraries and coding instrumental scripts.
 
+Why framework rules are needed at all? 
+* put multiple IT developers in one team,
+* help to understand what an application is doing at all,
+* increases productivity of a separate developer, by providing tools and reusable classes/functions.
+
 What is a rule in general? This is nothing else but limitations to be kept during developing process.
 
-There is proverb saying that: **perfect is an enemy of good** . This means that we should not expect to create such a framework, which solves all our future problems. Every framework will have its **shortcommings**. So if a framework doesn't help then at least it should not obstruct a programmers work. The **flexible** term evolves, which means that you should be able to do the same funcitonality in several ways, and when one way is blocked, you can make the functionality in another way. 
+There is proverb saying that: **perfect is an enemy of good** . This means that we should not expect to create such a framework, which solves all our future problems. Every framework will have its **shortcommings**. So if a framework doesn't help then at least it should not to obstruct a programmers work. The **flexible** term evolves, which means that you should be able to do the same functionality in several ways, and when one way is blocked, you should be able to make a functionality in an another way. 
 
 Lets describe "good" framework traits/statements.
 
@@ -48,14 +53,14 @@ Functional programming introduces [pure function](https://en.wikipedia.org/wiki/
 
 **Immutable argument data** means, that when you pass arguments to a function, they should not be changed after function ends its work. 
 For example when you want to modify an array/object in a function, you must create a new array/object and copy each element from the source array and fill modified data.
-This **increases readability** greatly, because you must not search in the code where your data is changed, as data you need appears once in your code. This feature increases ability to use simultaneous processing too, as the main problem for simultaneous processing is when two different threads are trying to modify the same data. **immutable arguments** principle completely solves this problem.
+This **increases readability** greatly, because you must not search in the code where your data is changed, as data you need appears once in your code. This feature increases ability to use a simultaneous processing too, as the main problem for a simultaneous processing is when two different threads are trying to modify the same data. **immutable arguments** principle completely solves this problem.
 
-**data processing encapsulation** means that all data you need for calculation, you must pass through function arguments. **No** global variables, **no** class parameters, **no** outside data should be received or modified during function execution.
-This also greatly increases readability as you feel safe when you call a function, because you know that it will not make any unexpected actions. When you really need to get data from outside (webservice or database) or write to outside (webservice or database), then you should write a separate function **specialized** for that task. And a business logic should be separated to different function which fully contracts **data processing encapsulation** principle.
+**data processing encapsulation** means that all data you need for calculation you must pass through function arguments. **No** global variables, **no** class parameters, **no** outside data should be received or modified during function execution.
+This also greatly increases readability as you feel safe when you call a function, because you know that it will not make any unexpected actions. When you really need to get data from outside (webservice or database) or write to outside (webservice or database), then you should write a separate function **specialized** for that task. And a business logic should be separated to a different function which fully contracts **data processing encapsulation** principle.
 
 **data processing determinism** means, that when you put same arguments to the function twice (or as many times you want), you should **always** receive the same result. 
 Actually this principle evolves from the **data processing encapsulation** or as we may say both of them comes in one couple.
-The main advantage of this principle is that you may now cover your code with **tests**, because when result is determined, your test result directly depends only on if the **tested function** is modified or not, but will not depend if "something" is changed in your program/system.
+The main advantage of this principle is that you may now cover your code with **tests**, because when result is determined, your test result directly depends only on function arguments and if the **tested function** is modified or not, but will not depend if "something" is changed in your program/system.
 
 
 
