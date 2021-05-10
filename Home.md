@@ -8,7 +8,7 @@ In general, framework is a set of rules which should be kept in the application 
 
 What is a rule in general? This is nothing else but limitations to be kept during developing process.
 
-There is proverb saying that: **perfect is an enemy of good** . What does it mean? This means that we should not expect to create such a framework, which solves all our future problems. So the following idea unfolds: If we can't make a perfect framework, then we should make just good enough framework. Also every framework will have its **shortcommings**. The question is, if these **shortcommings** will block the developing process or not. So if a framework if doesn't help then at least it should not obstruct a programmers work. So the **flexible** term evolves, which means that you should be able to do the same in several ways, because when one way is blocked, you go another :).
+There is proverb saying that: **perfect is an enemy of good** . This means that we should not expect to create such a framework, which solves all our future problems. Every framework will have its **shortcommings**. So if a framework doesn't help then at least it should not obstruct a programmers work. The **flexible** term evolves, which means that you should be able to do the same funcitonality in several ways, and when one way is blocked, you can make the functionality in another way. 
 
 Lets describe "good" framework traits/statements.
 
@@ -34,12 +34,13 @@ Lets analyze these rules first:
 * Easy to read code;
 * Easy to add business logic features, (good developing performance);
 
-The code must be explicit about what it is doing. Of course framework doesn't force a bad programmer to make a good code but still, if it is easy to navigate code and easy understand what it is doing even if we do not know full ideas of the framework, then the framework is good.
+The code must be explicit about what it is doing. Of course framework doesn't force a bad programmer to make a good code, but still if it is easy to navigate a code and easily understand what it is doing ( even if we do not know full ideas of the framework ), then the framework is good.
 
-So with these statements we may evaluate the framework if it is good or not in **euristic way** or in **practice**, but on theoretical basis we propose **functional programming** principle.
-There are special languages which work on **funcional programming** principles, which are not very popular, but here we will try to adopt the best what **functional programming** proposes. For example **java** programming language proposes **lambda expressions**, **php** proposes array_map, array_filter functions, which work in **lambda expression** principle.
+So with these statements we may evaluate the framework if it is good or not in **euristic way** or by tryng it in **practice**. We are going  propose a **functional programming** approach and its ideas, which helps a lot in the current topic.
 
-The features giving most benefit to functional programming are those:
+There are special languages which work strictly on **funcional programming** principles, which are not very popular, but here we will try to adopt the best what **functional programming** proposes and which could fit to any programming language.
+
+Functional programming introduces such principles which may be used in any programming language and helps to enhance your code a lot:
 
 * immutable argument data;
 * data processing encapsulation;
