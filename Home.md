@@ -141,10 +141,15 @@ First of all question arises: How many code lines, classes and function you need
 Also a framework flexibility comes back to mind: if the framework rules doesn't obstruct you to make a functionality which fall in to framework rules set or not.
 
 ## Conclusions
-We described some hints how to evaluate a particular framework is it "good" or not so good :).
+1. Described 9 hints how to evaluate a particular framework.
+1. Proposed **functional programing** principles organizing code and increasing its readability.
+1. Introduced **high cohesion** and **low coupling** principles of an objective programming.
+1. Introduced **layering** and **dependency injection** principles for achieving a "low coupling" feature of your application code.
+1. Introduced **testing** technique which helps to enhance an application stability and gave hints how it is related to a **functional programming** techniques of an application.
+1. Introduced **logging** technique which should help you to maintain your application.
 
 ## Following reading
-Next we will propose a layered architecture for building a particular framework.
+Next we will try to evaluate well known frameworks in the market using this paper hints.
 
-[Layered architecture framework](https://github.com/kukulis/framework/wiki/Layered-architecture-framework)
+
 
