@@ -38,7 +38,7 @@ The code must be explicit about what it is doing. Of course framework doesn't fo
 
 So with these statements we may evaluate the framework if it is good or not in an **euristic way** or by trying it in **practice**. We   propose a **functional programming** approach and its ideas, which helps a lot in the current topic.
 
-There are special languages which work strictly on **funcional programming** principles, which are not very popular, but here we will try to adopt the best what **functional programming** proposes and which could fit to any programming language.
+There are special languages which work strictly on **functional programming** principles; these languages are not very popular, but the principles they are using, may be used in other languages, **greatly** increasing quality of your code.
 
 Functional programming introduces [pure function](https://en.wikipedia.org/wiki/Pure_function) term which has such features:
 
