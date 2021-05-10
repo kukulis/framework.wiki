@@ -39,7 +39,7 @@ Lets analyze these rules first:
 * Easy to read code;
 * Easy to add business logic features, (good developing performance);
 
-The code must be explicit about what it is doing. Of course framework doesn't force a bad programmer to make a good code, but still if it is easy to navigate a code and easily understand what it is doing ( even if we do not know full ideas of the framework ), then the framework is good.
+The code must be explicit about what it is doing. Of course framework doesn't force a bad programmer to make a good code, but still if it is easy to navigate a code and easily understand what it is doing ( even if we do not know full ideas of the framework ), then the framework is easy to learn and it is also good in general sense.
 
 So with these statements we may evaluate the framework if it is good or not in an **euristic way** or by trying it in **practice**. We   propose a **functional programming** approach and its ideas, which helps a lot in the current topic.
 
