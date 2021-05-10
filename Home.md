@@ -7,9 +7,9 @@ What is a framework after all?
 In general, a framework is a set of rules which should be kept in the application developing process plus base code libraries and coding instrumental scripts.
 
 Why framework rules are needed at all? 
-* put multiple IT developers in one team,
-* help to understand what an application is doing at all,
-* increases productivity of a separate developer, by providing tools and reusable classes/functions.
+* framework lets to put multiple IT developers in one team,
+* framework helps to understand what an application is doing at all,
+* framework increases a productivity of a separate developer, by providing tools and reusable classes/functions to him.
 
 What is a rule in general? This is nothing else but limitations to be kept during developing process.
 
