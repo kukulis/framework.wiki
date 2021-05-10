@@ -77,8 +77,25 @@ Coupling is a term which describes how strong classes/function (more classes in 
 This is a usual problem of all big systems, because when systems grow larger, it comes harder and harder to make small changes, because each changes affects the whole system's work. This is an example of **high coupling** (BAD), instead of **low coupling** (GOOD) in your system.
 
 For **low coupling** there are two approach that helps to achieve lesser dependency between code parts:
-* dependency injection
-* layering/modular architecture.
+
+* a layering architecture (horizontal layering);
+* a modular architecture (vertical layering);
+* dependency injection.
+
+**Layering architecture** is a way to organize classes/functions of your application in layers, assigning hierarchy level to these layers. This layering lets to control relations between  classes/function of your application, in this way decreasing coupling. 
+Lets say we have two classes/functions A and B; depending on a hierarchy level of each class/funciton, it is granted or forbidden to call other class/function; that is: the higher level layer classes are allowed to call only functions/classes from own layer or **one level** lower layers. ( Note that there is a difference between "same layer" and "same level layer" ).
+Using layering architecture, instead of "net-like" call hierarchy we receive a "tree-like" call structure, so coupling is decreased.
+
+Inside a layer we also may want to implement a micro layering by splitting our classes/functions to:
+* data classes,
+* helpers with pure functions,
+* services.
+
+
+In a **modular architecture** we make layers "vertically". That is we separate uses/calls to classes/function that are outside module, into a separate "layer" inside the module. The same should work in an opposite way: a module should provide contracted classes/functions that may be called from outside classes/functions.
+In this way we make clear where module works inside itself and where it communicates to outside classes/function. 
+
+**Dependency injection** is a technique which lets you to combine your application from many modules, implementing some predefined interfaces and contracts. When modules/classes/functions are collected in to a single application, using **Dependency Injection**, they are "coupled" between each other using these "interfaces", instead of using exact classes. For example I am writing a class A which uses some exact class B from a module M2. If we are not using dependency injection we make a strong relation between class A and class B which signals about a **bad** high coupling situation. But if instead of using class B , the class A is using a predefined interface I which may be implemented not only in module "M2" but also in module "Mx", then no direct relation between class A and B remains, but only between A and I.  And the application **Dependency Injection** engine may use any "Mx" implementation of an interface I, including "M2". In this way we achieve a low coupling result in our application. The **Dependency injection** is usually applied to "services" classes 
 
 
 Later we will give examples where the **low coupling** and **high cohesion** are used in good and in a bad manner, and we will propose how to solve them.
