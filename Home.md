@@ -36,7 +36,7 @@ Lets analyze these rules first:
 
 The code must be explicit about what it is doing. Of course framework doesn't force a bad programmer to make a good code, but still if it is easy to navigate a code and easily understand what it is doing ( even if we do not know full ideas of the framework ), then the framework is good.
 
-So with these statements we may evaluate the framework if it is good or not in **euristic way** or by tryng it in **practice**. We are going  propose a **functional programming** approach and its ideas, which helps a lot in the current topic.
+So with these statements we may evaluate the framework if it is good or not in an **euristic way** or by trying it in **practice**. We   propose a **functional programming** approach and its ideas, which helps a lot in the current topic.
 
 There are special languages which work strictly on **funcional programming** principles, which are not very popular, but here we will try to adopt the best what **functional programming** proposes and which could fit to any programming language.
 
