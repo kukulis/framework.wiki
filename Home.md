@@ -97,8 +97,8 @@ Inside a layer we also may want to implement a micro layering by splitting our c
 * services.
 
 
-In a **modular architecture** we make layers "vertically". That is we separate uses/calls to classes/function that are outside module, into a separate "layer" inside the module. The same should work in an opposite way: a module should provide contracted classes/functions that may be called from outside classes/functions.
-In this way we make clear where module works inside itself and where it communicates to outside classes/function. 
+In a **modular architecture** we make layers "vertically". That is we separate uses/calls to classes/function that are outside module, into a separate package inside the module. The same should work in an opposite way: a module should provide a package of contracted classes/functions that may be called from outside classes/functions.
+In this way we make clear where module works inside itself and where it communicates to outside classes/function. So the coupling should be lowered too.
 
 **Dependency injection** is a technique which lets you to combine your application from many modules, implementing some predefined interfaces and contracts. When modules/classes/functions are collected in to a single application, using **Dependency Injection**, they are "coupled" between each other using these "interfaces", instead of using exact classes. For example I am writing a class A which uses some exact class B from a module M2. If we are not using dependency injection we make a strong relation between class A and class B which signals about a **bad** high coupling situation. But if instead of using class B , the class A is using a predefined interface I which may be implemented not only in module "M2" but also in module "Mx", then no direct relation between class A and B remains, but only between A and I.  And the application **Dependency Injection** engine may use any "Mx" implementation of an interface I, including "M2". In this way we achieve a low coupling result in our application. The **Dependency injection** is usually applied to "services" classes 
 
